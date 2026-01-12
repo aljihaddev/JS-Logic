@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --font-Lobster: "Lobster", sans-serif; 
+  --font-Lobster-Two: "Lobster Two", sans-serif; 
+}
