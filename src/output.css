@@ -171,21 +171,6 @@
   .table {
     display: table;
   }
-  .max-w-3 {
-    max-width: calc(var(--spacing) * 3);
-  }
-  .max-w-30 {
-    max-width: calc(var(--spacing) * 30);
-  }
-  .max-w-33 {
-    max-width: calc(var(--spacing) * 33);
-  }
-  .max-w-300 {
-    max-width: calc(var(--spacing) * 300);
-  }
-  .max-w-330 {
-    max-width: calc(var(--spacing) * 330);
-  }
   .max-w-332 {
     max-width: calc(var(--spacing) * 332);
   }
@@ -202,8 +187,23 @@
     border-style: var(--tw-border-style);
     border-width: 1px;
   }
+  .bg-\[\#1b1f22\] {
+    background-color: #1b1f22;
+  }
+  .bg-\[\#070f26\] {
+    background-color: #070f26;
+  }
+  .bg-\[\#10141e\] {
+    background-color: #10141e;
+  }
   .bg-\[\#030712\] {
     background-color: #030712;
+  }
+  .bg-\[\#31384d\] {
+    background-color: #31384d;
+  }
+  .bg-\[\#091432\] {
+    background-color: #091432;
   }
   .pt-0 {
     padding-top: calc(var(--spacing) * 0);
@@ -213,6 +213,9 @@
   }
   .pt-2 {
     padding-top: calc(var(--spacing) * 2);
+  }
+  .pt-3 {
+    padding-top: calc(var(--spacing) * 3);
   }
   .pt-5 {
     padding-top: calc(var(--spacing) * 5);
@@ -226,11 +229,8 @@
   .pt-10 {
     padding-top: calc(var(--spacing) * 10);
   }
-  .pt-12 {
-    padding-top: calc(var(--spacing) * 12);
-  }
-  .pt-12\.5 {
-    padding-top: calc(var(--spacing) * 12.5);
+  .pt-15 {
+    padding-top: calc(var(--spacing) * 15);
   }
   .pt-20 {
     padding-top: calc(var(--spacing) * 20);
@@ -241,26 +241,29 @@
   .pt-30 {
     padding-top: calc(var(--spacing) * 30);
   }
-  .pr-7 {
-    padding-right: calc(var(--spacing) * 7);
-  }
-  .pr-7\.5 {
-    padding-right: calc(var(--spacing) * 7.5);
-  }
-  .pl-1 {
-    padding-left: calc(var(--spacing) * 1);
+  .pt-35 {
+    padding-top: calc(var(--spacing) * 35);
   }
   .text-center {
     text-align: center;
-  }
-  .text-end {
-    text-align: end;
   }
   .font-Lobster {
     font-family: var(--font-Lobster);
   }
   .font-Lobster-Two {
     font-family: var(--font-Lobster-Two);
+  }
+  .text-\[1px\] {
+    font-size: 1px;
+  }
+  .text-\[10px\] {
+    font-size: 10px;
+  }
+  .text-\[11px\] {
+    font-size: 11px;
+  }
+  .text-\[12px\] {
+    font-size: 12px;
   }
   .text-\[25px\] {
     font-size: 25px;
@@ -271,16 +274,42 @@
   .text-\[60px\] {
     font-size: 60px;
   }
+  .text-\[100px\] {
+    font-size: 100px;
+  }
+  .text-\[110px\] {
+    font-size: 110px;
+  }
+  .text-\[111px\] {
+    font-size: 111px;
+  }
+  .text-\[112px\] {
+    font-size: 112px;
+  }
+  .text-\[113px\] {
+    font-size: 113px;
+  }
+  .text-\[115px\] {
+    font-size: 115px;
+  }
+  .text-\[116px\] {
+    font-size: 116px;
+  }
+  .text-\[120px\] {
+    font-size: 120px;
+  }
+  .text-\[125px\] {
+    font-size: 125px;
+  }
   .text-\[150px\] {
     font-size: 150px;
+  }
+  .text-\[1250px\] {
+    font-size: 1250px;
   }
   .font-normal {
     --tw-font-weight: var(--font-weight-normal);
     font-weight: var(--font-weight-normal);
-  }
-  .font-semibold {
-    --tw-font-weight: var(--font-weight-semibold);
-    font-weight: var(--font-weight-semibold);
   }
   .tracking-\[2px\] {
     --tw-tracking: 2px;
@@ -294,8 +323,17 @@
     --tw-tracking: 9px;
     letter-spacing: 9px;
   }
-  .text-\[\#3c455f\] {
-    color: #3c455f;
+  .text-\[\#3a435d\] {
+    color: #3a435d;
+  }
+  .text-\[\#464f6c\] {
+    color: #464f6c;
+  }
+  .text-\[\#687fbe\] {
+    color: #687fbe;
+  }
+  .text-\[\#030712\] {
+    color: #030712;
   }
   .text-\[\#31384d\] {
     color: #31384d;
@@ -349,6 +387,48 @@
     &:hover {
       @media (hover: hover) {
         color: #5a6891;
+      }
+    }
+  }
+  .hover\:text-\[\#5b6688\] {
+    &:hover {
+      @media (hover: hover) {
+        color: #5b6688;
+      }
+    }
+  }
+  .hover\:text-\[\#6a7eb6\] {
+    &:hover {
+      @media (hover: hover) {
+        color: #6a7eb6;
+      }
+    }
+  }
+  .hover\:text-\[\#464f6c\] {
+    &:hover {
+      @media (hover: hover) {
+        color: #464f6c;
+      }
+    }
+  }
+  .hover\:text-\[\#687fbe\] {
+    &:hover {
+      @media (hover: hover) {
+        color: #687fbe;
+      }
+    }
+  }
+  .hover\:text-\[\#6675a0\] {
+    &:hover {
+      @media (hover: hover) {
+        color: #6675a0;
+      }
+    }
+  }
+  .hover\:text-\[\#030712\] {
+    &:hover {
+      @media (hover: hover) {
+        color: #030712;
       }
     }
   }
